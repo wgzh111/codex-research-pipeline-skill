@@ -1,0 +1,43 @@
+project:
+  name: "research_project"
+  field: "TBD"
+  target_venue: "TBD"
+  year_range: [2021, 2026]
+  language: "en"
+
+sources:
+  metadata:
+    - openalex
+    - semantic_scholar
+    - arxiv
+    - crossref
+    - unpaywall
+  pdf_policy: "auto_open_access_else_manual"
+  bibliography: "library/bib/references.bib"
+
+models:
+  orchestrator: "codex"
+  reviewer_panel:
+    - domain
+    - methods
+    - writing
+    - adversarial
+
+gates:
+  topic_selection: manual
+  idea_selection: manual
+  experiment_plan: manual
+  manuscript_review: manual
+  final_integrity: mandatory
+
+paths:
+  raw_papers: "library/papers_raw"
+  metadata: "library/metadata"
+  index: "library/index.jsonl"
+  paper_cards: "01_literature/paper_cards"
+  evidence_bank: "01_literature/evidence_bank.md"
+  ideas: "02_ideas"
+  experiments: "03_experiments"
+  manuscript: "04_manuscript"
+  review: "05_review"
+  release: "06_release"

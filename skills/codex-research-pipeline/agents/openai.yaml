@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Research Pipeline"
+  short_description: "Orchestrate topic-to-paper research workflows"
+  default_prompt: "Use codex-research-pipeline to set up or run a staged research workflow from topic discovery through literature review, idea generation, experiments, manuscript drafting, review, revision, and release."
