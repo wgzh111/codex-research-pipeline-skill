@@ -54,3 +54,23 @@ Use this reference when Stage 05 needs diagrams, workflow figures, method illust
 - Every diagram has editable source, not only PNG/PDF.
 - Captions state what the figure shows without overstating evidence.
 - Color, labels, and text are readable in single-column and two-column formats.
+
+## Installed Figure Skills
+
+`fireworks-tech-graph` is installed locally at:
+
+```text
+~/.codex/skills/fireworks-tech-graph
+```
+
+Use it for Stage 05 technical diagrams when the figure is a workflow, architecture, data-flow, sequence, swimlane, state-machine, ER diagram, agent/memory diagram, or concept map. It generates editable SVG and exported PNG. After installing, restart Codex so the skill appears in the active skill list.
+
+For manuscript use, save both files:
+
+```text
+04_manuscript/figures/<fig_id>.svg
+04_manuscript/figures/<fig_id>.png
+```
+
+Then record the generator as `fireworks-tech-graph` in `figure_manifest.json`.
+
